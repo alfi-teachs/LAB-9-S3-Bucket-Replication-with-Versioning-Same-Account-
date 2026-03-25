@@ -1,6 +1,8 @@
 # LAB-9-S3-Bucket-Replication-with-Versioning-Same-Account-
 Implementing S3 Replication Between Source and Destination Buckets
 
+https://www.youtube.com/watch?v=Yg5KlyXIT4I&t=4s
+
 # What you’ll learn
 
 How replication works between two S3 buckets
